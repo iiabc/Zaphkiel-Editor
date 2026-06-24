@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    container_name: zaphkiel-web-editor
+    ports:
+      - "3111:80"
+    restart: always
+
